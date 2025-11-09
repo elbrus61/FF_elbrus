@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\xestaxana\xestaxana\bin\Debug\net8.0-windows\xestaxana.exe
+C:\Users\user\source\repos\xestaxana\xestaxana\bin\Debug\net8.0-windows\xestaxana.deps.json
+C:\Users\user\source\repos\xestaxana\xestaxana\bin\Debug\net8.0-windows\xestaxana.runtimeconfig.json
+C:\Users\user\source\repos\xestaxana\xestaxana\bin\Debug\net8.0-windows\xestaxana.dll
+C:\Users\user\source\repos\xestaxana\xestaxana\bin\Debug\net8.0-windows\xestaxana.pdb
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.Form1.resources
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.csproj.GenerateResource.cache
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.AssemblyInfo.cs
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.dll
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\refint\xestaxana.dll
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.pdb
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.genruntimeconfig.cache
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\ref\xestaxana.dll
+C:\Users\user\source\repos\xestaxana\xestaxana\obj\Debug\net8.0-windows\xestaxana.Form2.resources
